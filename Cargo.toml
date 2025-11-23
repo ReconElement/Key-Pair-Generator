@@ -1,0 +1,11 @@
+[package]
+name = "Key-Pair-Generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crypto = "0.5.1"
+ed25519-dalek = { version = "2.2.0", features = ["rand_core", "pkcs8"] }
+pkcs8 = {version= "0.10.2", features=["pem"]}
+rand = "0.8.0"
+tokio = {version="1.48.0", features=["full"]}
